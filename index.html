@@ -100,7 +100,7 @@ The autograder checks that a real POST request containing /posts is made.
         </p>
 
         <label>Post ID</label>
-        <input id="thisPostID" type="number" value="1">
+        <input id="PostID" type="number" value="1">
 
         <button onclick="getPost()">GET Post</button>
 
@@ -132,7 +132,7 @@ The autograder checks that a real POST request containing /posts is made.
         // Async functions always return a promise, which can be used to handle the response from the API.
         async function getPost() {
 
-            const id = document.getElementById("thisPostID").value;
+            const id = document.getElementById("PostID").value;
 
             // Perform GET request using fetch() from
             // https://jsonplaceholder.typicode.com/posts/
