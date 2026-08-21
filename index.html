@@ -175,7 +175,7 @@ The autograder checks that a real POST request containing /posts is made.
             );
 
             const data = await response.json();
-
+            // Show results on browser
             document.getElementById("postResult").textContent =
                 JSON.stringify(data, null, 4);
         }
